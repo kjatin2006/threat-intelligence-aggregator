@@ -1,0 +1,6 @@
+8.8.8.8
+9.9.9.9
+malicious-site.com
+https://phish.ru/login
+admin@badmail.com
+44d88612fea8a8f36de82e1278abb02f

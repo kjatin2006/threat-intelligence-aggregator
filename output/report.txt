@@ -1,0 +1,20 @@
+THREAT INTELLIGENCE REPORT
+========================================
+Feeds Processed: 2
+Total Indicators: 14
+Unique Indicators: 11
+Medium Risk Indicators: 3
+High Risk Indicators: 0
+
+Top Correlated Indicators:
+8.8.8.8 | Seen 2 | Medium
+1.1.1.1 | Seen 1 | Low
+http://evil-domain.ru/login | Seen 1 | Low
+phishing@test.com | Seen 1 | Low
+malicious-site.com | Seen 2 | Medium
+evil-domain.ru | Seen 1 | Low
+44d88612fea8a8f36de82e1278abb02f | Seen 2 | Medium
+9.9.9.9 | Seen 1 | Low
+https://phish.ru/login | Seen 1 | Low
+admin@badmail.com | Seen 1 | Low
+phish.ru | Seen 1 | Low

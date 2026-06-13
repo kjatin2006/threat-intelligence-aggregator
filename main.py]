@@ -1,0 +1,14 @@
+from modules.loader import load_file
+from modules.parser import extract_iocs
+
+data = load_file("feeds/sample_feed1.txt")
+
+results = extract_iocs(data)
+
+print("=== Parsed Threat Indicators ===\n")
+
+for category, values in results.items():
+    print(category + ":")
+    for item in values:
+        print(" -", item)
+    print()

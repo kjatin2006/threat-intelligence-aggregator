@@ -1,0 +1,64 @@
+{
+    "feeds_processed": 2,
+    "total_indicators": 14,
+    "unique_indicators": 11,
+    "medium_risk": 3,
+    "high_risk": 0,
+    "correlated_results": [
+        {
+            "indicator": "8.8.8.8",
+            "count": 2,
+            "severity": "Medium"
+        },
+        {
+            "indicator": "1.1.1.1",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "http://evil-domain.ru/login",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "phishing@test.com",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "malicious-site.com",
+            "count": 2,
+            "severity": "Medium"
+        },
+        {
+            "indicator": "evil-domain.ru",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "44d88612fea8a8f36de82e1278abb02f",
+            "count": 2,
+            "severity": "Medium"
+        },
+        {
+            "indicator": "9.9.9.9",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "https://phish.ru/login",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "admin@badmail.com",
+            "count": 1,
+            "severity": "Low"
+        },
+        {
+            "indicator": "phish.ru",
+            "count": 1,
+            "severity": "Low"
+        }
+    ]
+}
